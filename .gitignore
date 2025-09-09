@@ -1,0 +1,32 @@
+# =========================
+# Backend (Python / Flask)
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.env
+credentials/
+uploads/
+
+# =========================
+# Frontend (Flutter / Dart)
+# =========================
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+android/.gradle/
+android/local.properties
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/

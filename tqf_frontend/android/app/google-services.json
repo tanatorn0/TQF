@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "9881900946",
+    "project_id": "tqf-project",
+    "storage_bucket": "tqf-project.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:9881900946:android:1bb980fb948943f2ed534b",
+        "android_client_info": {
+          "package_name": "th.ac.rmutto.tqf.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "9881900946-rpgoran6llkhu1bjdcqlg0l1voimvpfo.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "th.ac.rmutto.tqf.app",
+            "certificate_hash": "2e178f182f4778489e379032e71bf1b96f8c9702"
+          }
+        },
+        {
+          "client_id": "9881900946-cemjacrmf9koe6jlcqen5c7op4v70to7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyARpIwANOxYQcRMGLzhmGfakf1aSSvlX9k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "9881900946-bdch6k3be17sld2dqjeiqidodbsmim92.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

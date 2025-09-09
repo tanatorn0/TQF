@@ -1,0 +1,35 @@
+name: tqf_frontend
+description: "A new Flutter project."
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_sign_in: ^6.2.1
+  cupertino_icons: ^1.0.8
+  flutter_screenutil: ^5.9.0
+  firebase_core: 3.15.2
+  firebase_auth: 5.7.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+flutter:
+
+  uses-material-design: true
+  assets:
+    - assets/images/Logologo.png
+    - assets/images/Google.png
+    - assets/images/checkmark.png
+    - assets/images/approve.png
+    - assets/images/summary.png
+    - assets/images/submit.png
